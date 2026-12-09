@@ -5,9 +5,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const review =
-  "★☆☆☆☆ Vacuum: it eats every crumb I was saving, screams when " +
+  "★☆☆☆☆ Vacuum: it eats every crumb I was saving for later, " +
+  "screams when " +
   "it touches my tail, and gets thanked for cleaning. I do all " +
-  "that free and get called a menace.";
+  "that free and get called a menace. Would not lick again, ever.";
 
 const length = [...review].length;
 if (length < 1 || length > 200) {
